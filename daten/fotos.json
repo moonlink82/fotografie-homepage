@@ -2,6 +2,23 @@
   "fotos": [
     {
       "kategorie": "astro",
+      "bild": "/bilder/Milchstraße 10.05.2025_Jahmo_Composite.webp",
+      "titel": "Milchstraße über den Nebelwiesen bei Jahmo",
+      "datum": "2026-05-12",
+      "ort": "Jahmo",
+      "beschreibung": "Milchstraße über den Nebelwiesen bei Jahmo\n\nIn einer klaren Mainacht steigt die Milchstraße über den Wiesen bei Jahmo auf. Ihr hellstes Stück, die Region um das galaktische Zentrum, zieht sich in leuchtenden Sternwolken quer über den Himmel, durchzogen von dunklen Staubbändern. Unten im Tal hat sich Bodennebel gebildet, der wie ein Schleier zwischen den Bäumen liegt. Eingerahmt von Ästen und Blättern wirkt die Szene fast wie ein Blick durch ein Fenster ins All.\n\nDas Bild ist ein Komposit: Himmel und Vordergrund wurden getrennt aufgenommen und anschließend zusammengesetzt. So lassen sich die Sterne scharf und rauscharm abbilden und gleichzeitig die Landschaft mit allen Details zeigen.\n\nWissenswertes zum Bild\n\nFrühaufsteher-Milchstraße: Im Mai geht das Zentrum der Milchstraße erst spät in der Nacht auf. Wer es sehen will, muss in den Stunden nach Mitternacht draußen sein, bevor die Morgendämmerung einsetzt.\nDer Große Riss: Das dunkle Band, das die Milchstraße in zwei helle Streifen zu teilen scheint, ist eine riesige Kette von Staubwolken. Sie verdeckt das Licht von Milliarden Sternen dahinter.\nNebel aus klarer Nacht: Bodennebel entsteht gerade in klaren, windstillen Nächten. Der Boden gibt seine Wärme ungehindert an den Himmel ab, die Luft darüber kühlt aus, und die Feuchtigkeit kondensiert zu feinen Tröpfchen. Für Nachtfotografen ist das ein Glücksfall, denn klarer Himmel und Nebel treffen nur selten so schön zusammen.\nWarum zwei Aufnahmen: Bei langen Belichtungen wandern die Sterne durch die Erddrehung und werden zu Strichen. Deshalb wird der Himmel oft mit einer Nachführung oder in vielen kurzen Einzelbildern aufgenommen, der Vordergrund dagegen getrennt. Erst im Komposit kommt beides scharf zusammen.",
+      "titel_en": "Milky Way over the misty meadows near Jahmo",
+      "beschreibung_en": "Milky Way over the misty meadows near Jahmo\n\nOn a clear May night, the Milky Way rises above the meadows near Jahmo. Its brightest part, the region around the galactic center, stretches across the sky in glowing star clouds, laced with dark lanes of dust. Down in the valley, ground fog has formed and lies like a veil between the trees. Framed by branches and leaves, the scene feels almost like looking through a window into space.\n\nThis image is a composite: the sky and the foreground were photographed separately and then combined. This allows the stars to be captured sharp and low in noise while showing the landscape in full detail.\n\nDid you know?\n\nAn early-morning Milky Way: In May, the center of the Milky Way rises only late at night. To see it, you have to be out in the hours after midnight, before dawn begins.\nThe Great Rift: The dark band that seems to split the Milky Way into two bright streams is a vast chain of dust clouds, hiding the light of billions of stars behind it.\nFog from a clear night: Ground fog forms on clear, calm nights. The ground radiates its warmth freely into the sky, the air above it cools, and moisture condenses into tiny droplets. For night photographers it's a lucky break, since a clear sky and fog rarely come together this beautifully.\nWhy two exposures: During long exposures, the Earth's rotation turns stars into trails. That's why the sky is often captured with a tracking mount or in many short frames, while the foreground is shot separately. Only the composite brings both together in sharp detail.",
+      "teleskop": "Samyang 14mm",
+      "kamera": "Canon EOS 750d",
+      "ha": null,
+      "oiii": null,
+      "duo": null,
+      "rgb": null,
+      "sonstiges": ""
+    },
+    {
+      "kategorie": "astro",
       "bild": "/bilder/IMG_7866-Bearbeitet.webp",
       "titel": "Milchstraße über der Elbe",
       "datum": "2026-08-14",
