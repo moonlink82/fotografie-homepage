@@ -1,6 +1,23 @@
 {
   "fotos": [
     {
+      "kategorie": "natur",
+      "bild": "/bilder/landscape_nature/IMG_0176-Bearbeitet-Bearbeitet.webp",
+      "titel": "tanz der Lichter",
+      "datum": "2024-12-28",
+      "ort": "Wittenberg",
+      "beschreibung": "In einer nebligen Winternacht verwandelt sich ein gewöhnlicher Kreisverkehr in ein Kunstwerk aus Licht. Während die Kamera lange belichtet, ziehen die vorbeifahrenden Autos leuchtende Bahnen über den Asphalt: weiß und bläulich die Scheinwerfer, rot die Rückleuchten. Die Fahrzeuge selbst sind verschwunden, übrig bleiben nur ihre Wege, die sich in eleganten Kurven um die Mittelinsel winden. Der Nebel hüllt die Straßenlaternen in weiche Lichtkegel und gibt der Szene eine fast geheimnisvolle Stimmung.\n\n# Wie Lichtspuren entstehen\nBei einer Langzeitbelichtung bleibt der Kameraverschluss mehrere Sekunden oder sogar Minuten offen. Alles, was sich nicht bewegt, wird scharf abgebildet. Bewegte Lichtquellen dagegen zeichnen ihren Weg als durchgehende Linie ins Bild. Oft werden mehrere Aufnahmen übereinandergelegt, damit möglichst viele Lichtspuren zusammenkommen.\n\n# Weiß hin, rot zurück\nAn den Farben lässt sich die Fahrtrichtung ablesen. Fährt ein Auto auf die Kamera zu, sieht sie seine weißen Scheinwerfer. Fährt es weg, hinterlässt es rote Spuren der Rückleuchten. So zeigt das Bild ganz nebenbei, wie der Verkehr durch den Kreisel fließt.\n\n# Licht im Nebel\nDie winzigen Wassertröpfchen im Nebel streuen das Licht der Laternen in alle Richtungen. Deshalb sind die Lichtkegel so deutlich zu sehen, und die unterschiedlichen Farben der Lampen, warmes Orange und kühles Weiß, treten besonders schön hervor.",
+      "titel_en": "Tanz der Lichter",
+      "beschreibung_en": "On a foggy winter night, an ordinary roundabout turns into a work of art made of light. While the camera takes a long exposure, passing cars draw glowing paths across the asphalt: white and bluish from the headlights, red from the taillights. The vehicles themselves have vanished, leaving only their paths winding in elegant curves around the central island. The fog wraps the streetlights in soft cones of light and gives the scene an almost mysterious mood.\n\n# How light trails are made\nDuring a long exposure, the camera's shutter stays open for several seconds or even minutes. Everything that stands still is rendered sharp, while moving lights draw their path as a continuous line. Often several frames are stacked so that as many light trails as possible come together.\n\n# White coming, red going\nThe colors reveal the direction of travel. When a car drives toward the camera, it records the white headlights. When it drives away, it leaves red trails from the taillights. So the image quietly shows how traffic flows through the roundabout.\n\n# Light in the fog\nThe tiny water droplets in the fog scatter the light of the streetlamps in all directions. That's why the cones of light are so clearly visible, and the different colors of the lamps, warm orange and cool white, stand out so beautifully.",
+      "kamera": "Canon 750D",
+      "sonstiges": "",
+      "objektiv": "Tokina 11-16",
+      "brennweite": 11,
+      "blende": "f/14",
+      "verschlusszeit": "30",
+      "iso": 100
+    },
+    {
       "kategorie": "astro",
       "bild": "/bilder/IC 410_200pds_14.11.2026.webp",
       "titel": "Kaulquappennebel IC 410",
