@@ -2,6 +2,31 @@
   "fotos": [
     {
       "kategorie": "astro",
+      "bild": "/bilder/IC 410_200pds_14.11.2026.webp",
+      "titel": "Kaulquappennebel IC 410",
+      "datum": "2026-11-14",
+      "ort": "Mochau",
+      "beschreibung": "IC 410 ist ein großer Emissionsnebel im Sternbild Fuhrmann. Die rot leuchtende Wolke aus Wasserstoffgas wird von einem jungen Sternhaufen in ihrem Inneren angestrahlt, NGC 1893. Seine heißen, massereichen Sterne bringen das Gas zum Leuchten und blasen mit ihrer Strahlung einen Hohlraum in die Wolke. Dunkle Staubfetzen ziehen sich durch den Nebel, und mittendrin schwimmen die berühmten „Kaulquappen“.\n\n# Die Kaulquappen\nDie beiden hellen, schlanken Strukturen nahe der Bildmitte sind dichte Gasklumpen mit langen Schweifen. Sie erinnern an Kaulquappen und haben dem Nebel seinen Spitznamen gegeben. Jede von ihnen ist etwa zehn Lichtjahre lang. Ihre Schweife zeigen vom Sternhaufen weg, weil Strahlung und Sternwinde das Gas nach außen drücken.\n\n# Sternentstehung in den Köpfen\nIn den dichten Köpfen der Kaulquappen ist das Gas so stark zusammengedrückt, dass dort vermutlich gerade neue Sterne entstehen. Der Nebel ist also eine aktive Sternenwiege.\n\n# Weit entfernt\nIC 410 liegt rund 12.000 Lichtjahre von uns entfernt, am äußeren Rand unserer Milchstraße. Der Sternhaufen NGC 1893 in seinem Zentrum ist erst etwa vier Millionen Jahre alt, aus kosmischer Sicht also ein Neugeborenes.\n\n# Fast 17 Stunden Licht\nFür dieses Bild wurde in zwei Nächten fast 17 Stunden lang belichtet. Ein Teil der Aufnahmen entstand mit einem Hα-Filter, der nur das rote Licht des Wasserstoffs durchlässt und die feinen Strukturen im Gas besonders deutlich hervorhebt.",
+      "titel_en": "Tadpoles Nebula IC 410",
+      "beschreibung_en": "IC 410 is a large emission nebula in the constellation Auriga. The red glowing cloud of hydrogen gas is illuminated by a young star cluster within it, NGC 1893. Its hot, massive stars make the gas glow and carve out a cavity in the cloud with their radiation. Dark wisps of dust drift through the nebula, and right in the middle swim the famous \"tadpoles\".\n\n# The tadpoles\nThe two bright, slender structures near the center of the image are dense clumps of gas with long tails. They resemble tadpoles and gave the nebula its nickname. Each of them is about ten light-years long. Their tails point away from the star cluster, as radiation and stellar winds push the gas outward.\n\n# Star formation in the heads\nIn the dense heads of the tadpoles, the gas is compressed so strongly that new stars are probably forming there right now. The nebula is an active stellar nursery.\n\n# Far away\nIC 410 lies about 12,000 light-years from us, near the outer edge of our Milky Way. The star cluster NGC 1893 at its center is only about four million years old, a newborn on cosmic time scales.\n\n# Almost 17 hours of light\nThis image collects almost 17 hours of exposure over two nights. Part of the data was captured through an H-alpha filter, which passes only the red light of hydrogen and brings out the fine structures in the gas.",
+      "teleskop": "Newton 200/1000 (Sky-Watcher 200PDS)",
+      "kamera": "ZWO ASI2600MC Air, gekühlt auf −15 °C",
+      "ha": {
+        "anzahl": 29,
+        "sekunden": 900,
+        "gain": 200
+      },
+      "oiii": null,
+      "duo": null,
+      "rgb": {
+        "anzahl": 58,
+        "sekunden": 600,
+        "gain": 101
+      },
+      "sonstiges": "Montierung- Skywatcher EQ6-R Pro, Guiding mit ZWO ASI220MM Air, Steuerung über ASIAIR, Bearbeitung in PixInsight und GraXpert. Gesamtbelichtung 16 h 55 min in den Nächten 12./13. und 13./14.11.2026"
+    },
+    {
+      "kategorie": "astro",
       "bild": "/bilder/Milchstraße 10.05.2025_Jahmo_Composite.webp",
       "titel": "Milchstraße über den Nebelwiesen bei Jahmo",
       "datum": "2026-05-12",
