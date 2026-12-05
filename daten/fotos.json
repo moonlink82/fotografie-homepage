@@ -2,6 +2,27 @@
   "fotos": [
     {
       "kategorie": "astro",
+      "bild": "/bilder/IMG_7866-Bearbeitet.webp",
+      "titel": "Milchstraße über der Elbe",
+      "datum": "2026-08-14",
+      "ort": "Gallin",
+      "beschreibung": "Milchstraße über der Elbe bei Gallin\n\nÜber der Elbe bei Gallin spannt sich das Band der Milchstraße quer über den Himmel. Tausende Sterne funkeln, dazwischen ziehen sich helle Sternwolken und dunkle Staubbänder durch das leuchtende Band. Die ruhige Wasseroberfläche der Elbe spiegelt den Himmel, am rechten Rand stehen Bäume als dunkle Silhouette. Am Horizont leuchtet ein warmer, gelblicher Schein und erinnert daran, wie selten wirklich dunkle Nächte geworden sind.\n\nWissenswertes zur Milchstraße\n\nWir schauen von innen: Die Milchstraße ist unsere Heimatgalaxie, eine riesige Spiralgalaxie mit mehreren hundert Milliarden Sternen. Weil wir selbst in ihrer Scheibe sitzen, sehen wir sie von der Seite als leuchtendes Band über den Himmel.\nUnvorstellbar groß: Ihr Durchmesser beträgt über 100.000 Lichtjahre. Unser Sonnensystem liegt rund 26.000 Lichtjahre von ihrem Zentrum entfernt in einem der Spiralarme.\nDunkle Wolken: Die dunklen Stellen im Band sind keine Lücken zwischen den Sternen. Dort schieben sich riesige Staubwolken vor das Licht der dahinterliegenden Sterne.\nDie beste Jahreszeit: In Deutschland zeigt sich der hellste Teil der Milchstraße, die Richtung zum Zentrum, vor allem in den Sommermonaten. Dann steht er tief über dem südlichen Horizont.\nVerlorene Nacht: Für einen Großteil der Menschen in Deutschland ist die Milchstraße wegen der künstlichen Beleuchtung kaum noch oder gar nicht mehr zu sehen. Selbst weit entfernte Städte erzeugen am Horizont eine Lichtglocke wie hier im Bild.",
+      "titel_en": "Milky Way over the Elbe",
+      "beschreibung_en": "Milky Way over the Elbe near Gallin\n\nOn a clear August night, the band of the Milky Way stretches across the sky above the Elbe near Gallin. Thousands of stars sparkle, while bright star clouds and dark dust lanes weave through the glowing band. The calm surface of the river mirrors the sky, and trees stands as a dark silhouette on the right. A warm, yellowish glow on the horizon is a reminder of how rare truly dark nights have become.\n\nDid you know?\n\nA view from the inside: The Milky Way is our home galaxy, a vast spiral galaxy with several hundred billion stars. Because we live within its disk, we see it edge-on as a glowing band across the sky.\nUnimaginably large: It measures more than 100,000 light-years across. Our solar system lies about 26,000 light-years from its center, in one of its spiral arms.\nDark clouds: The dark patches in the band are not gaps between the stars. They are huge clouds of dust blocking the light of the stars behind them.\nThe best season: In Central Europe, the brightest part of the Milky Way, toward its center, is best seen in the summer months, low above the southern horizon.\nThe lost night: For most people in Germany, the Milky Way is barely visible or not visible at all because of artificial lighting. Even distant towns create a glowing dome of light on the horizon, as seen in this image.",
+      "teleskop": "Tokina 11-16 mm f/2.8",
+      "kamera": "Canon EOS 750d",
+      "ha": null,
+      "oiii": null,
+      "duo": null,
+      "rgb": {
+        "anzahl": 1,
+        "sekunden": 20,
+        "gain": 3200
+      },
+      "sonstiges": ""
+    },
+    {
+      "kategorie": "astro",
       "bild": "/bilder/LBN 576_15.09.2026_860mm.webp",
       "titel": "Der Knoblauch-Nebel LBN 576",
       "datum": "2026-09-15",
