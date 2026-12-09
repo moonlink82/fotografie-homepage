@@ -50,6 +50,7 @@ collections:
                   - { name: beschreibung_en, label: "Beschreibung – Englisch (optional)", widget: text, required: false, hint: "Gleiche Regeln wie oben (Zwischenüberschrift, Absätze). Leer lassen = deutsche Beschreibung erscheint." }
                   - { name: teleskop, label: Teleskop / Objektiv, widget: string, required: false, hint: "z. B. Refraktor 72/420" }
                   - { name: kamera, label: Kamera, widget: string, required: false }
+                  - { name: entfernung, label: "Entfernung in Lichtjahren (optional)", widget: number, value_type: float, required: false, hint: "Nur die Zahl, z. B. 2500000 für Andromeda oder 1350 für den Orionnebel. Wird als Lichtlaufzeit angezeigt („2,5 Millionen Jahre“). Leer lassen = keine Anzeige." }
                   - name: ha
                     label: "H-Alpha"
                     widget: object
