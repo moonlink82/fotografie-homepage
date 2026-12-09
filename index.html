@@ -87,8 +87,9 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,7vw,5.2rem)
 .slide{position:absolute;inset:0;opacity:0;filter:blur(18px) brightness(.55);transform:scale(1.04);transition:opacity 2.4s cubic-bezier(.4,0,.2,1),filter 2.4s cubic-bezier(.4,0,.2,1),transform 2.6s cubic-bezier(.2,.7,.2,1)}
 .slide.on{opacity:1;z-index:1;filter:none;transform:none}
 .slide.out{z-index:0;opacity:0;filter:brightness(.35);transform:scale(1.01);transition:opacity 2.4s ease,filter 2.4s ease}
-.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
-.slide.on img{animation:drift 9s ease-out forwards}
+.slide{will-change:opacity,filter,transform;backface-visibility:hidden}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);will-change:transform;backface-visibility:hidden}
+.slide.on img,.slide.out img{animation:drift 10s cubic-bezier(.25,.1,.25,1) forwards}
 @keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.1)}}
 .show::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(5,7,11,.45),transparent 22%,transparent 50%,rgba(5,7,11,.8))}
 .show-word{position:absolute;z-index:3;left:clamp(1rem,3.4vw,3rem);bottom:clamp(6.5rem,15vh,9.5rem);font-family:var(--display);font-weight:700;font-size:clamp(4rem,13.5vw,13rem);line-height:.8;letter-spacing:-.05em;pointer-events:none;text-shadow:0 4px 40px rgba(0,0,0,.35)}
@@ -107,6 +108,15 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,7vw,5.2rem)
 .show-dots button.done i{width:100%}
 .show-dots button.on i{animation:fill var(--dur,7s) linear forwards}
 @keyframes fill{to{width:100%}}
+/* Hochkant: das Querformat-Bild gleitet langsam seitlich durch, statt nur einen Ausschnitt zu zeigen */
+@media(orientation:portrait){
+  .slide img{position:absolute;top:0;left:0;height:100%;width:auto;min-width:100%;max-width:none;transform:none}
+  .slide.on img,.slide.out img{animation:pan 10s cubic-bezier(.37,0,.63,1) forwards}
+  .slide:nth-child(even).on img,.slide:nth-child(even).out img{animation-name:panback}
+  .show-cap{left:clamp(1rem,4vw,3rem);right:clamp(1rem,4vw,3rem);top:auto;bottom:calc(clamp(6.5rem,15vh,9.5rem) + clamp(4rem,13.5vw,13rem)*.9);text-align:left;max-width:none}
+}
+@keyframes pan{from{transform:translateX(calc((100vw - 100%) * .2))}to{transform:translateX(calc((100vw - 100%) * .8))}}
+@keyframes panback{from{transform:translateX(calc((100vw - 100%) * .8))}to{transform:translateX(calc((100vw - 100%) * .2))}}
 @media(max-width:680px){
   .show{height:86svh}
   .show-word{font-size:19vw;bottom:5.6rem}
@@ -118,7 +128,7 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,7vw,5.2rem)
   .show-dots{width:100%;margin:0;order:-1}
   .show-dots button{flex:1}
 }
-@media(prefers-reduced-motion:reduce){.slide.on img{animation:none}.slide,.slide.out{transition:opacity 1.2s;filter:none;transform:none}}
+@media(prefers-reduced-motion:reduce){.slide.on img,.slide.out img{animation:none!important}.slide,.slide.out{transition:opacity 1.2s;filter:none;transform:none}}
 .intro{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,6vw,6rem);padding:clamp(3.5rem,8vw,6rem) 0 clamp(2rem,4vw,3rem);align-items:start}
 .intro h2{font-family:var(--display);font-weight:700;font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.05;letter-spacing:-.025em;max-width:16ch}
 .intro .quote{font-size:clamp(1.05rem,1.5vw,1.2rem);max-width:58ch;color:rgba(236,231,222,.85)}
