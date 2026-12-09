@@ -84,15 +84,16 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,7vw,5.2rem)
 
 /* ---------- Startseite: bildschirmfüllende Diashow ---------- */
 .show{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#05070B;color:#F4F0E8}
-.slide{position:absolute;inset:0;opacity:0;filter:blur(18px) brightness(.55);transform:scale(1.04);transition:opacity 2.4s cubic-bezier(.4,0,.2,1),filter 2.4s cubic-bezier(.4,0,.2,1),transform 2.6s cubic-bezier(.2,.7,.2,1)}
-.slide.on{opacity:1;z-index:1;filter:none;transform:none}
-.slide.out{z-index:0;opacity:0;filter:brightness(.35);transform:scale(1.01);transition:opacity 2.4s ease,filter 2.4s ease}
-.slide{will-change:opacity,filter,transform;backface-visibility:hidden}
-.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);will-change:transform;backface-visibility:hidden}
-.slide.on img,.slide.out img{animation:drift 10s cubic-bezier(.25,.1,.25,1) forwards}
-@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.1)}}
+.slide{position:absolute;inset:0;opacity:0;filter:blur(18px) brightness(.55);transition:opacity 2.4s cubic-bezier(.4,0,.2,1),filter 2.4s cubic-bezier(.4,0,.2,1)}
+.slide.on{opacity:1;z-index:1;filter:none}
+.slide.out{z-index:0;opacity:0;filter:brightness(.35);transition:opacity 2.4s ease,filter 2.4s ease}
+.slide{will-change:opacity,filter;backface-visibility:hidden}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.03);will-change:transform;backface-visibility:hidden}
+.slide.on img,.slide.out img{animation:drift 11s linear forwards}
+@keyframes drift{from{transform:scale(1.03)}to{transform:scale(1.18)}}
 .show::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(5,7,11,.45),transparent 22%,transparent 50%,rgba(5,7,11,.8))}
-.show-word{position:absolute;z-index:3;left:clamp(1rem,3.4vw,3rem);bottom:clamp(6.5rem,15vh,9.5rem);font-family:var(--display);font-weight:700;font-size:clamp(4rem,13.5vw,13rem);line-height:.8;letter-spacing:-.05em;pointer-events:none;text-shadow:0 4px 40px rgba(0,0,0,.35)}
+.show-word{position:absolute;z-index:3;left:clamp(1rem,3.4vw,3rem);bottom:clamp(4.4rem,9vh,6rem);font-family:var(--display);font-weight:400;font-size:clamp(2.6rem,6.5vw,6.2rem);line-height:.85;letter-spacing:-.035em;color:rgba(244,240,232,.88);pointer-events:none;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.show-word span{color:rgba(244,240,232,.55)}
 .show-cap{position:absolute;z-index:3;right:clamp(1rem,4vw,3.5rem);top:clamp(5.5rem,14vh,8rem);max-width:min(520px,70vw);text-align:right;transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
 .show-cap.out{opacity:0;transform:translateY(-8px)}
 .sc-title{display:block;font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,3vw,2.7rem);line-height:1.02;letter-spacing:-.025em;text-shadow:0 2px 24px rgba(0,0,0,.45)}
@@ -113,14 +114,15 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,7vw,5.2rem)
   .slide img{position:absolute;top:0;left:0;height:100%;width:auto;min-width:100%;max-width:none;transform:none}
   .slide.on img,.slide.out img{animation:pan 10s cubic-bezier(.37,0,.63,1) forwards}
   .slide:nth-child(even).on img,.slide:nth-child(even).out img{animation-name:panback}
-  .show-cap{left:clamp(1rem,4vw,3rem);right:clamp(1rem,4vw,3rem);top:auto;bottom:calc(clamp(6.5rem,15vh,9.5rem) + clamp(4rem,13.5vw,13rem)*.9);text-align:left;max-width:none}
+  .show-cap{left:clamp(1rem,4vw,3rem);right:clamp(1rem,4vw,3rem);top:auto;bottom:calc(clamp(4.4rem,9vh,6rem) + clamp(2.6rem,6.5vw,6.2rem)*1.1);text-align:left;max-width:none}
 }
 @keyframes pan{from{transform:translateX(calc((100vw - 100%) * .2))}to{transform:translateX(calc((100vw - 100%) * .8))}}
 @keyframes panback{from{transform:translateX(calc((100vw - 100%) * .8))}to{transform:translateX(calc((100vw - 100%) * .2))}}
 @media(max-width:680px){
   .show{height:86svh}
-  .show-word{font-size:19vw;bottom:5.6rem}
-  .show-cap{left:1rem;right:1rem;top:auto;bottom:calc(6.4rem + 19vw*.85);text-align:left;max-width:none}
+  .show-word{font-size:12vw;bottom:5.2rem}
+  .show-word span{display:block}
+  .show-cap{left:1rem;right:1rem;top:auto;bottom:calc(6.4rem + 21vw);text-align:left;max-width:none}
   .show-go{gap:.5rem 1.2rem}
   .show-go a{font-size:1.05rem}
   .show-go a small{display:none}
@@ -822,7 +824,7 @@ function renderStart(){
   for(let i=0;S.length<6&&(i<A.length||i<N.length);i++){if(A[i])S.push(A[i]);if(N[i]&&S.length<6)S.push(N[i])}
   const go=k=>`<a href="#${k}">${esc(CATS[k].title)}<small>${t('images',byCat(k).length)}</small></a>`;
   $('#show').innerHTML=S.map((p,i)=>`<div class="slide${i?'':' on'}" data-open="${p.id}"><img src="${src(p)}" alt="${esc(p.titel)}" ${i?'loading="lazy"':''}></div>`).join('')+
-    `<div class="show-word" aria-hidden="true">${esc(name)}</div><div class="show-cap" id="showCap"></div>`+
+    `<div class="show-word" aria-hidden="true">${esc(name)}${CONFIG.zusatz?` <span>${esc(CONFIG.zusatz)}</span>`:''}</div><div class="show-cap" id="showCap"></div>`+
     `<div class="show-go">${go('astro')}${go('natur')}<div class="show-dots">${S.map((p,i)=>`<button type="button" aria-label="${esc(p.titel)}" data-i="${i}"><i></i></button>`).join('')}</div></div>`;
   $('#show').dataset.ids=S.map(p=>p.id).join(',');
   SHOW={list:S,i:-1};showSlide(0);
