@@ -1,6 +1,102 @@
 {
   "fotos": [
     {
+      "kategorie": "astro",
+      "bild": "/bilder/LBN 690_150p_23.04.2026.webp",
+      "titel": "Staubschleier in der Giraffe – LBN 690",
+      "datum": "2026-04-23",
+      "ort": "Mochau",
+      "beschreibung": "Abseits der bekannten Himmelsobjekte, im unscheinbaren Sternbild Giraffe, liegt dieses Gebiet voller Staub und schwach leuchtender Wolken. Feine graue und bräunliche Schleier ziehen sich quer über das Bild, an einigen Stellen leuchten bläuliche Nebel um helle Sterne. Im Katalog von Beverly Lynds ist die Region als LBN 690 verzeichnet und gehört dort zur lichtschwächsten Helligkeitsklasse. Das Bild ist ein Mosaik aus zwei Feldern.\n\n# Wenn Staub Sternenlicht spiegelt\nDie blauen Nebel sind Reflexionsnebel. Sie leuchten nicht selbst, sondern feine Staubkörnchen streuen das Licht naher, heller Sterne. Blaues Licht wird dabei stärker gestreut als rotes, deshalb erscheinen diese Wolken bläulich. Es ist derselbe Effekt, der auch unseren Taghimmel blau färbt.\n\n# Staub überall\nDie grauen und braunen Schleier sind riesige Wolken aus kaltem Staub, die nur ganz schwach vom Licht der Milchstraße beleuchtet werden. Sie sind so lichtschwach, dass sie mit bloßem Auge und selbst im Teleskop völlig unsichtbar bleiben. Erst viele Stunden Belichtung machen sie sichtbar.\n\n# Fast 20 Stunden für zarte Wolken\nFür dieses Mosaik wurde in fünf Nächten insgesamt fast 20 Stunden lang belichtet. Gerade bei so schwachen Staubwolken ist jede zusätzliche Stunde wichtig, damit die feinen Strukturen aus dem Hintergrundrauschen hervortreten.",
+      "titel_en": "Dust veils in Camelopardalis – LBN 690",
+      "beschreibung_en": "Away from the famous deep-sky objects, in the inconspicuous constellation Camelopardalis, lies this region full of dust and faintly glowing clouds. Delicate grey and brownish veils stretch across the image, and in places bluish nebulae glow around bright stars. In Beverly Lynds' catalog, the region is listed as LBN 690 and belongs to the faintest brightness class. The image is a two-panel mosaic.\n\n# When dust reflects starlight\nThe blue nebulae are reflection nebulae. They don't glow on their own; instead, tiny dust grains scatter the light of nearby bright stars. Blue light is scattered more strongly than red, which is why these clouds appear bluish. It's the same effect that makes our daytime sky blue.\n\n# Dust everywhere\nThe grey and brown veils are vast clouds of cold dust, only very faintly lit by the light of the Milky Way. They are so faint that they remain completely invisible to the naked eye and even through a telescope. Only many hours of exposure reveal them.\n\n# Almost 20 hours for delicate clouds\nThis mosaic collects almost 20 hours of exposure over five nights. With such faint dust clouds, every extra hour counts in lifting the fine structures out of the background noise.",
+      "teleskop": "Newton 150/750 (Sky-Watcher 150P)",
+      "kamera": "ZWO ASI2600MC Air, gekühlt auf −15 °C",
+      "entfernung": null,
+      "ha": null,
+      "oiii": null,
+      "duo": null,
+      "rgb": {
+        "anzahl": 118,
+        "sekunden": 600,
+        "gain": 200
+      },
+      "sonstiges": "Mosaik aus 2 Feldern (je 59 × 600 s). Montierung Sky-Watcher EQ6-R Pro, Guiding mit ZWO ASI220MM Air, Steuerung über ASIAIR, Bearbeitung in PixInsight und Photoshop. Gesamtbelichtung 19 h 40 min in den Nächten 8./9., 9./10., 10./11., 21./22. und 22./23.04.2026"
+    },
+    {
+      "kategorie": "astro",
+      "bild": "/bilder/LBN 862.webp",
+      "titel": "Lower-Nebel Sh2-261 (LBN 862)",
+      "datum": "2026-03-04",
+      "ort": "Mochau",
+      "beschreibung": "Im Grenzgebiet zwischen den Sternbildern Orion und Zwillinge leuchtet dieser große, lichtschwache Wasserstoffnebel. Er ist als Sh2-261 oder Lower-Nebel bekannt und besteht aus mehreren Teilen, die im Katalog von Beverly Lynds als LBN 862, 863 und 864 geführt werden. Rote Gasschleier winden sich in Bögen und Wirbeln durch das Bild, dazwischen liegen dunkle Staubwolken. Im Zentrum sitzt ein heller blauer Stern, um den sich eine zarte, schalenförmige Struktur zeigt.\n\n# Entdeckt von Vater und Sohn\nDer Nebel trägt den Namen von Harold und Charles Lower, einem Vater und seinem Sohn aus den USA. Die beiden Hobbyastronomen entdeckten ihn 1939 auf einer Fotoplatte, die sie mit einer selbst gebauten Schmidt-Kamera aufgenommen hatten. Ein schönes Beispiel dafür, dass Amateure schon damals echte Entdeckungen machen konnten.\n\n# Ein Stern auf der Flucht\nZum Leuchten gebracht wird der Nebel vermutlich von einem sehr heißen, massereichen Stern in seinem Inneren. Dieser Stern ist ein sogenannter Schnellläufer: Er bewegt sich ungewöhnlich schnell durch die Milchstraße, wahrscheinlich weil er einst aus seinem Geburtshaufen herausgeschleudert wurde.\n\n# Wie weit entfernt?\nDie Entfernung des Nebels ist schwer zu bestimmen. Je nach Messmethode liegen die Schätzungen zwischen etwa 3.200 und 6.200 Lichtjahren. Sicher ist nur, dass er am äußeren Rand unserer Milchstraße liegt, weit draußen zwischen zwei Spiralarmen.",
+      "titel_en": "Lower's Nebula Sh2-261 (LBN 862)",
+      "beschreibung_en": "In the border region between the constellations Orion and Gemini glows this large, faint hydrogen nebula. It is known as Sh2-261 or Lower's Nebula and consists of several parts, listed in Beverly Lynds' catalog as LBN 862, 863 and 864. Red veils of gas wind through the image in arcs and swirls, separated by dark dust clouds. At the center sits a bright blue star, surrounded by a delicate shell-like structure.\n\n# Discovered by father and son\nThe nebula is named after Harold and Charles Lower, a father and son from the USA. The two amateur astronomers discovered it in 1939 on a photographic plate they had taken with a homemade Schmidt camera. A fine example of amateurs making genuine discoveries even back then.\n\n# A star on the run\nThe nebula is probably lit up by a very hot, massive star within it. This star is a so-called runaway star: it moves unusually fast through the Milky Way, most likely because it was once flung out of its birth cluster.\n\n# How far away?\nThe nebula's distance is hard to pin down. Depending on the method, estimates range from about 3,200 to 6,200 light-years. What is certain is that it lies near the outer edge of our Milky Way, far out between two spiral arms.",
+      "teleskop": "Newton 200/1000 (Sky-Watcher 200PDS)",
+      "kamera": "ZWO ASI2600MC Air, gekühlt auf −15 °C",
+      "entfernung": 3.2,
+      "ha": null,
+      "oiii": null,
+      "duo": {
+        "anzahl": 29,
+        "sekunden": 900,
+        "gain": 200
+      },
+      "rgb": {
+        "anzahl": 60,
+        "sekunden": 30,
+        "gain": 0
+      },
+      "sonstiges": "Montierung Sky-Watcher EQ6-R Pro, Guiding mit ZWO ASI220MM Air, Steuerung über ASIAIR, Bearbeitung in PixInsight. Gesamtbelichtung 7 h 45 min in den Nächten 2./3., 3./4. und 4.03.2026. Sterne separat in RGB aufgenommen"
+    },
+    {
+      "kategorie": "astro",
+      "bild": "/bilder/IC443_520mm.webp",
+      "titel": "Quallennebel IC 443",
+      "datum": "2026-02-20",
+      "ort": "Mochau",
+      "beschreibung": "Der Quallennebel IC 443 im Sternbild Zwillinge ist der Überrest einer gewaltigen Sternexplosion. Vor Tausenden von Jahren explodierte hier ein massereicher Stern als Supernova. Seine Druckwelle rast seitdem durch das umgebende Gas und formt dabei die leuchtende Kuppel mit ihren herabhängenden Fäden, die an eine Qualle erinnert. Links im Bild breitet sich der zartere Emissionsnebel Sh2-249 aus, durchzogen von dunklen Staubbändern. Die beiden hellen, gelblichen Sterne sind Propus und Tejat, zwei Sterne im Fuß der Zwillinge.\n\n# Wie alt ist die Qualle?\nDas genaue Alter des Supernova-Überrests ist umstritten. Die Schätzungen reichen von etwa 3.000 bis über 30.000 Jahre. Am Rand des Nebels haben Astronomen einen Neutronenstern entdeckt, den extrem dichten Kern des explodierten Sterns.\n\n# Zusammenstoß mit einer Gaswolke\nDie Druckwelle der Explosion trifft im Quallennebel auf eine dichte Molekülwolke. Dabei wird das Gas zusammengepresst und zum Leuchten gebracht. Genau dort entstehen auch die besonders hellen, scharf begrenzten Kanten der Kuppel.\n\n# Eine kosmische Teilchenschleuder\nIC 443 ist für die Forschung besonders wichtig. Beobachtungen mit dem Weltraumteleskop Fermi zeigten, dass Supernova-Überreste wie dieser die kosmische Strahlung erzeugen: winzige Teilchen, die mit fast Lichtgeschwindigkeit durchs All rasen und auch die Erde ständig treffen.\n\n# Viel Geduld für zarte Fäden\nDie feinen Strukturen des Nebels sind sehr lichtschwach. Sie wurden mit einem Duo-Narrowband-Filter aufgenommen, der nur das Licht von Wasserstoff und Sauerstoff durchlässt. Die Sterne kamen in kurzen Farbaufnahmen dazu.",
+      "titel_en": "Jellyfish Nebula IC 443",
+      "beschreibung_en": "The Jellyfish Nebula IC 443 in the constellation Gemini is the remnant of a tremendous stellar explosion. Thousands of years ago, a massive star exploded here as a supernova. Its shock wave has been racing through the surrounding gas ever since, shaping the glowing dome with its trailing filaments that resemble a jellyfish. To the left spreads the fainter emission nebula Sh2-249, laced with dark dust lanes. The two bright yellowish stars are Propus and Tejat, two stars at the feet of the Twins.\n\n# How old is the jellyfish?\nThe exact age of the supernova remnant is debated. Estimates range from about 3,000 to more than 30,000 years. At the edge of the nebula, astronomers have found a neutron star, the extremely dense core of the exploded star.\n\n# A collision with a gas cloud\nIn the Jellyfish Nebula, the explosion's shock wave runs into a dense molecular cloud. The gas is compressed and made to glow. This is where the especially bright, sharply defined edges of the dome come from.\n\n# A cosmic particle accelerator\nIC 443 is especially important to science. Observations with the Fermi space telescope showed that supernova remnants like this one produce cosmic rays: tiny particles that race through space at nearly the speed of light and constantly strike the Earth.\n\n# Patience for delicate filaments\nThe fine structures of the nebula are very faint. They were captured with a dual-narrowband filter that passes only the light of hydrogen and oxygen. The stars were added from short color exposures.",
+      "teleskop": "Skywatcher 150p",
+      "kamera": "ZWO ASI2600MC Air, gekühlt auf −15 °C",
+      "entfernung": 5,
+      "ha": null,
+      "oiii": null,
+      "duo": {
+        "anzahl": 26,
+        "sekunden": 600,
+        "gain": 200
+      },
+      "rgb": {
+        "anzahl": 30,
+        "sekunden": 60,
+        "gain": 101
+      },
+      "sonstiges": "Montierung Sky-Watcher EQ6-R Pro, Guiding mit ZWO ASI220MM Air, Steuerung über ASIAIR, Bearbeitung in PixInsight. Gesamtbelichtung 4 h 50 min in der Nacht 19./20.02.2026. Sterne separat in RGB aufgenommen"
+    },
+    {
+      "kategorie": "astro",
+      "bild": "/bilder/M51_200pds_21.03.2026.webp",
+      "titel": "Whirlpool-Galaxie M51",
+      "datum": "2026-03-21",
+      "ort": "Mochau",
+      "beschreibung": "Die Whirlpool-Galaxie M51 im Sternbild Jagdhunde ist eine der schönsten Spiralgalaxien am Himmel. Wir blicken fast genau von oben auf sie und sehen deshalb ihre beiden Spiralarme in voller Pracht: bläulich leuchtende Regionen voller junger Sterne, durchzogen von rötlichen Sternentstehungsgebieten und dunklen Staubbändern. Am Ende eines Arms hängt ihre kleinere Begleiterin NGC 5195, eine gelbliche Galaxie, die gerade an M51 vorbeizieht. Rund um beide zeigen sich zarte Gasschleier, die von dieser kosmischen Begegnung erzählen.\n\n# Ein Tanz zweier Galaxien\nNGC 5195 ist der Whirlpool-Galaxie sehr nahe gekommen. Ihre Schwerkraft zerrt an M51, verstärkt deren Spiralarme und löst dort eine Welle neuer Sternentstehung aus. Die feinen Gasfahnen um die Begleiterin sind Material, das bei dieser Begegnung herausgerissen wurde.\n\n# Die erste erkannte Spirale\nCharles Messier entdeckte die Galaxie 1773, sah aber nur einen verschwommenen Fleck. Erst 1845 erkannte Lord Rosse mit seinem riesigen Teleskop in Irland die Spiralform. M51 war damit das erste Objekt am Himmel, an dem eine Spiralstruktur beobachtet wurde, lange bevor man wusste, dass es sich um eine eigene Galaxie handelt.\n\n# Unvorstellbar weit\nDas Licht von M51 war rund 23 bis 31 Millionen Jahre zu uns unterwegs, je nachdem, welcher Entfernungsmessung man folgt. Die Galaxie ist etwas kleiner als unsere Milchstraße, enthält aber ebenfalls viele Milliarden Sterne.\n\n# Galaxien im Hintergrund\nWer genau hinsieht, entdeckt im Bild weitere kleine, längliche Lichtflecken. Das sind keine Sterne, sondern ferne Galaxien, die noch viel weiter entfernt sind als M51.",
+      "titel_en": "Whirlpool Galaxy M51",
+      "beschreibung_en": "The Whirlpool Galaxy M51 in the constellation Canes Venatici is one of the most beautiful spiral galaxies in the sky. We see it almost exactly face-on, revealing its two spiral arms in full splendor: bluish regions full of young stars, laced with reddish star-forming regions and dark dust lanes. At the end of one arm hangs its smaller companion NGC 5195, a yellowish galaxy that is passing by M51. Around both, delicate veils of gas tell the story of this cosmic encounter.\n\n# A dance of two galaxies\nNGC 5195 has come very close to the Whirlpool Galaxy. Its gravity tugs at M51, strengthens its spiral arms and triggers a wave of new star formation. The faint plumes of gas around the companion are material torn out during this encounter.\n\n# The first spiral ever seen\nCharles Messier discovered the galaxy in 1773 but saw only a blurry patch. It was not until 1845 that Lord Rosse, using his giant telescope in Ireland, recognized its spiral shape. M51 thus became the first object in the sky in which a spiral structure was observed, long before anyone knew it was a separate galaxy.\n\n# Unimaginably far away\nThe light from M51 traveled about 23 to 31 million years to reach us, depending on which distance measurement you follow. The galaxy is somewhat smaller than our Milky Way but also contains many billions of stars.\n\n# Galaxies in the background\nIf you look closely, you'll spot more small, elongated patches of light in the image. These are not stars but distant galaxies, much farther away than M51.",
+      "teleskop": "Newton 200/1000 (Sky-Watcher 200PDS)",
+      "kamera": "ZWO ASI2600MC Air, gekühlt auf −15 °C",
+      "entfernung": null,
+      "ha": null,
+      "oiii": null,
+      "duo": null,
+      "rgb": {
+        "anzahl": 152,
+        "sekunden": 600,
+        "gain": 101
+      },
+      "sonstiges": "Montierung Sky-Watcher EQ6-R Pro, Guiding mit ZWO ASI220MM Air, Steuerung über ASIAIR"
+    },
+    {
       "kategorie": "natur",
       "bild": "/bilder/landscape_nature/_MG_0907-Bearbeitet.webp",
       "titel": "Licht und Schatten im Herbst",
