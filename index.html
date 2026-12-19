@@ -388,7 +388,8 @@ body.calm .jg .cap,body.calm .jg .tile::after{opacity:0!important}
   .lb.idle .lb-ui{opacity:1;pointer-events:auto}
   .lb.zoom .lb-stage{display:block}
 }
-@media(max-width:760px){
+/* Handy hochkant (nicht im flachen Querformat – dafür gilt der Block darüber) */
+@media(max-width:760px) and (orientation:portrait),(max-width:760px) and (min-height:521px){
   .lb.on{display:flex;flex-direction:column}
   .lb-top{order:-1;position:relative;flex:none;background:#070B14;padding:.6rem .8rem;pointer-events:auto}
   .lb-stage{position:relative;inset:auto;flex:1;min-height:0;padding:.4rem}
