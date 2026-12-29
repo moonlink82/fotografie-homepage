@@ -116,7 +116,10 @@ collections:
           - { name: name, label: "Name / Marke (Logo)", widget: string }
           - { name: zusatz, label: "Zusatz im Logo", widget: string, required: false }
           - { name: email, label: "E-Mail-Adresse (Kontakt & Druckanfragen)", widget: string }
-          - { name: instagram, label: "Instagram-Link", widget: string, required: false }
+          - { name: instagram, label: "Instagram-Link Astro", widget: string, required: false }
+          - { name: instagram_natur, label: "Instagram-Link Natur", widget: string, required: false }
+          - { name: facebook, label: "Link zur Facebook-Seite", widget: string, required: false, hint: "Vollständige Adresse mit https://. Leer lassen = wird nicht angezeigt." }
+          - { name: whatsapp, label: "Link zum WhatsApp-Kanal", widget: string, required: false, hint: "Vollständige Adresse mit https://. Leer lassen = wird nicht angezeigt." }
 
           # --- Google ---
           - { name: seo_beschreibung, label: "Kurzbeschreibung für Google (ca. 150 Zeichen)", widget: text, required: false, hint: "Erscheint in den Google-Suchergebnissen unter dem Titel." }
