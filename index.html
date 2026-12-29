@@ -138,6 +138,15 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,7vw,5.2rem)
 .intro h2{font-family:var(--display);font-weight:700;font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.05;letter-spacing:-.025em;max-width:16ch}
 .intro .quote{font-size:clamp(1.05rem,1.5vw,1.2rem);max-width:58ch;color:rgba(236,231,222,.85)}
 .intro .quote p+p{margin-top:.9rem}
+.social{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.8rem;margin-top:0}
+.social:empty{display:none}
+.social a{display:inline-flex;align-items:center;gap:.7rem;padding:.9rem 1.4rem;border-radius:8px;font-size:1.05rem;font-weight:700;color:#fff;transition:transform .3s,filter .3s}
+.social .s-instagram{background:linear-gradient(45deg,#C9600F,#D6246E 45%,#8A2FC0 75%,#4F5BD5)}
+.social .s-facebook{background:#1668DA}
+.social .s-whatsapp{background:#10806F}
+.social a:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.social svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:520px){.social{display:grid;grid-template-columns:1fr 1fr}.social a{padding:.85rem .6rem;font-size:.86rem;gap:.45rem;white-space:nowrap}.social svg{width:22px;height:22px}}
 @media(max-width:760px){.intro{grid-template-columns:1fr;gap:1.2rem}}
 .printband{display:flex;align-items:center;gap:clamp(1rem,3vw,2.2rem);margin:0 0 clamp(4rem,8vw,6rem);padding:clamp(.9rem,2vw,1.3rem);background:var(--ink2);border-left:3px solid var(--dusk);border-radius:0 10px 10px 0}
 .printband img{width:clamp(120px,16vw,210px);aspect-ratio:3/2;object-fit:cover;border-radius:6px;flex:none}
@@ -441,6 +450,7 @@ body.calm .jg .cap,body.calm .jg .tile::after{opacity:0!important}
       <div class="intro">
         <h2 data-i18n="introTitle">Was über und unter dem Horizont von Wittenberg passiert.</h2>
         <div class="quote" id="quoteText"></div>
+        <nav class="social" id="socialStart"></nav>
       </div>
       <div class="printband" id="printBand">
         <img id="pbImg" alt="">
@@ -464,7 +474,7 @@ body.calm .jg .cap,body.calm .jg .tile::after{opacity:0!important}
         <div id="gearBox"></div>
         <div class="actions">
           <a class="btn accent" id="mailBtn" href="#" data-i18n="writeMail">E-Mail schreiben</a>
-          <a class="btn ghost" id="igLink" href="#">Instagram</a>
+          <span id="socialAbout" style="display:contents"></span>
         </div>
         <p class="contact"><span data-i18n="contact">Kontakt</span>: <span id="mailText"></span></p>
       </div>
@@ -490,7 +500,7 @@ body.calm .jg .cap,body.calm .jg .tile::after{opacity:0!important}
   <div class="wrap">
     <a class="logo" href="#start" id="logo2"></a>
     <nav>
-      <a href="#astro" data-i18n="navAstro">Astro</a><a href="#natur" data-i18n="navNatur">Natur &amp; Landschaft</a><a href="#ueber" data-i18n="navAbout">Über mich</a><a id="igLink2" href="#">Instagram</a><a href="#impressum" data-i18n="navLegal">Impressum &amp; Datenschutz</a>
+      <a href="#astro" data-i18n="navAstro">Astro</a><a href="#natur" data-i18n="navNatur">Natur &amp; Landschaft</a><a href="#ueber" data-i18n="navAbout">Über mich</a><span id="socialFtr" style="display:contents"></span><a href="#impressum" data-i18n="navLegal">Impressum &amp; Datenschutz</a>
     </nav>
     <p class="ftr-note" id="ftrNote"></p>
     <small id="copy"></small>
@@ -778,7 +788,14 @@ function applySettings(){
   $('#ftrNote').innerHTML=CONFIG.email?t('ftrNote',`<a href="${mailto(t('printSubj'))}">${esc(CONFIG.email)}</a>`):'';
   const logoHtml=`${esc(CONFIG.name)} <span>${esc(CONFIG.zusatz)}</span>`;
   $('#logo').innerHTML=logoHtml;$('#logo2').innerHTML=logoHtml;
-  ['#igLink','#igLink2'].forEach(s=>$(s).href=CONFIG.instagram||'#');
+  /* Soziale Netzwerke: nur ausgefüllte Links anzeigen */
+  const social=[['instagram','Instagram Astro'],['instagram_natur',LANG==='en'?'Instagram Nature':'Instagram Natur'],['facebook','Facebook'],['whatsapp',LANG==='en'?'WhatsApp channel':'WhatsApp-Kanal']]
+    .map(([k,label])=>[(CONFIG[k]||'').trim(),label,k]).filter(([u])=>/^https:\/\//i.test(u));
+  /* dieselben Symbole wie im Teilen-Menü */
+  const icon=k=>$(`[data-share=${k==='facebook'?'fb':k==='whatsapp'?'wa':'ig'}] svg`).outerHTML;
+  $('#socialStart').innerHTML=social.map(([u,label,k])=>`<a class="s-${k.split('_')[0]}" href="${esc(u)}" target="_blank" rel="noopener">${icon(k)}${label}</a>`).join('');
+  const links=cls=>social.map(([u,label])=>`<a${cls} href="${esc(u)}" target="_blank" rel="noopener">${label}</a>`).join('');
+  $('#socialAbout').innerHTML=links(' class="btn ghost"');$('#socialFtr').innerHTML=links('');
   $('#mailText').textContent=CONFIG.email||'';$('#mailText2').textContent=CONFIG.email||'';
   $('#copy').textContent=`© ${new Date().getFullYear()} ${CONFIG.name||''} ${CONFIG.zusatz||''} · ${t('copyright')}`;
   $('#quoteText').innerHTML=textHtml(loc('startseite_text'),false);
